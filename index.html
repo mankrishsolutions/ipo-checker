@@ -7,7 +7,7 @@
 <title>IPO Pulse</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=13">
+<link rel="stylesheet" href="style.css?v=14">
 <link rel="icon" type="image/x-icon" href="favicon.ico">
 </head>
 
@@ -22,7 +22,7 @@
     <button class="nav on" data-view="check"><i>⚡</i>Check IPOs</button>
     <button class="nav" data-view="history"><i>🕘</i>Past checks</button>
     <button class="nav" data-view="how"><i>💡</i>How it works</button>
-    <p class="note">Research only. Not a recommendation to apply.</p>
+    <p class="note">Fundamental research only. Not investment advice.</p>
 </aside>
 <header class="top">
   <button id="menu" class="menu" aria-label="Open menu">☰</button>
@@ -52,19 +52,19 @@
     <section class="view" id="history"><h1>Past checks</h1><div id="hist"></div></section>
     <section class="view" id="how">
         <h1>How it works</h1>
-        <p class="sub">Four areas are scored from 0 to 100, then combined into one score.</p>
+        <p class="sub">Four fundamental areas are scored from 0 to 100 and combined into one transparent research score. No unofficial or grey-market figures are used.</p>
         <ul class="plain">
-            <li><b>Market demand (35%):</b> GMP as a share of the price band, subscription multiples, institutional bidding.</li>
-            <li><b>Company financials (30%):</b> revenue and profit growth, profit margin, return on equity, debt.</li>
-            <li><b>Valuation (20%):</b> P/E, price to book, and P/E against profit growth.</li>
-            <li><b>News and reviews (15%):</b> tone of recent headlines and how many say subscribe or avoid.</li>
-            <li>A higher score means the public data looks stronger. It is not a recommendation to apply or not to apply. If a source has no data, that area is left out and confidence drops.</li>
+            <li><b>Financial growth (35%):</b> 3-year revenue and profit (PAT) CAGR, year-on-year growth consistency, and net worth expansion.</li>
+            <li><b>Profitability &amp; balance sheet health (30%):</b> PAT margin, Return on Equity (ROE), ROCE, Debt-to-Equity ratio, and Fresh Issue vs. Offer for Sale mix.</li>
+            <li><b>Valuation (25%):</b> Post-IPO P/E ratio, Price-to-Book (P/B), and P/E relative to profit growth (PEG).</li>
+            <li><b>Official demand &amp; reviews (10%):</b> Verified exchange subscription (QIB and overall) and fundamental analyst review headlines.</li>
+            <li>A higher score reflects stronger public financial data. If a section has no data yet (such as subscription for upcoming IPOs), its weight is redistributed across the available fundamental pillars and confidence adjusts accordingly.</li>
         </ul>
     </section>
     <footer class="text-center py-3">
         © <span id="copyrightYear"></span> Akshar Solutions. All Rights Reserved.
     </footer>
 </main>
-<script src="app.js?v=13"></script>
+<script src="app.js?v=14"></script>
 </body>
 </html>
